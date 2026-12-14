@@ -113,12 +113,10 @@ Real-Estate-Data-Analysis/
 ├── Real_Estate_Final_Case_Study.pdf
 ├── data/
 │   ├── customers.csv
+│   ├──Real_estate(cleaned).csv
 │   └── properties.csv
 ├── outputs/                        # Generated when the notebook runs
-│   ├── real_estate_cleaned.csv
-│   ├── validation_summary.json
-│   └── ...                         # Summary CSVs
-└── figures/                        # Nine generated PNG charts
+│   └── real_estate_cleaned.csv                        
 ```
 
 The supplied `real_estate_cleaned.csv` is a prepared output, not a required notebook input. An additional semicolon-delimited `Real_estate(cleaned).csv` export has a different structure (200 rows × 20 fields); it is not used by the final notebook and should not be substituted for the raw source files.
